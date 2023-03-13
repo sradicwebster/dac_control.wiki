@@ -1,5 +1,1 @@
 There is a consensus that negative emission technologies (NETs), that remove carbon dioxide (CO<sub>2</sub>) or other greenhouse gases from the atmosphere, will be required to meet the Paris Agreement goal of limiting global warming to well below $2\degree C$. A promising NET is direct air capture (DAC) which separates CO<sub>2</sub> from the atmosphere for subsequent storage. The major challenge with DAC is the relative low concentration of CO<sub>2</sub> in air at 412 ppm meaning large amounts of air need to be processed. Despite this there are several possible gas scrubbing technologies that has been proposed for DAC including wet scrubbing using alkali hydroxide or amines or via adsorption on solid amine sorbents.
-
-# References
-
-F. Sabatino, A. Grimm, F. Gallucci, M. van Sint Annaland, G. J. Kramer, and M. Gazzani, ‘A comparative energy and costs assessment and optimization for direct air capture technologies’, Joule, vol. 5, no. 8, pp. 2047–2076, Aug. 2021, doi: 10.1016/j.joule.2021.05.023.
